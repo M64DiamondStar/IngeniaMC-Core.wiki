@@ -1,16 +1,16 @@
 ## Admin Commands:
-`/adm back` Teleports you back to the last known location
-`/adm day` Makes it day
-`/adm fly` Makes you fly
-`/adm givehead` Paste a head behind to get the head
-`/adm hat` Put's the item on you head
-`/adm heal` Heals you
-`/adm night` Makes it night
-`/adm nightvision` Gives you nightvision
-`/adm speed` Changes your speed
-`/adm undress` Takes off all your clothes
-`/adm weatherclear` Cleares the weather
-`/gms /gms /gmsp /gma` Changes gamemode 
+* `/adm back` Teleports you back to the last known location
+* `/adm day` Makes it day
+* `/adm fly` Makes you fly
+* `/adm givehead` Paste a head behind to get the head
+* `/adm hat` Puts the item on you head
+* `/adm heal` Heals you
+* `/adm night` Makes it night
+* `/adm nightvision` Gives you nightvision
+* `/adm speed` Changes your speed
+* `/adm undress` Takes off all your clothes
+* `/adm weatherclear` Cleares the weather
+* `/gms /gms /gmsp /gma` Changes gamemode 
 
 
 
