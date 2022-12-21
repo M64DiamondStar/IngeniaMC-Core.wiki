@@ -81,11 +81,11 @@ Manage the ridecount of the players.
 **Gates**
 Manage the gates of a ride.
 
-`/ig attraction gates <category> <name> <add/remove>` Adds or removes gates from the given ride.
+* `/ig attraction gates <category> <name> <add/remove>` Adds or removes gates from the given ride.
 
 
 **Leaderboard**
 Manage the leaderboard of a ride.
 
-`/ig attraction leaderboard <category> <name> setLocation` Sets the location of the leaderboard to the item frame you're looking at. This also means that you must look at an item frame. Else the command will not work.
-`/ig attraction leaderboard <category> <name> reload` Reloads the leaderboard for every player.
+* `/ig attraction leaderboard <category> <name> setLocation` Sets the location of the leaderboard to the item frame you're looking at. This also means that you must look at an item frame. Else the command will not work.
+* `/ig attraction leaderboard <category> <name> reload` Reloads the leaderboard for every player.
