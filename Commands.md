@@ -72,4 +72,4 @@ Generates an operating GUI for the given attraction
 **Ridecount**
 Manage the ridecount of the players.
 
-`/ig attraction ridecount <category> <name> <add/get/remove/set> [amount]` Add, get, set or remove ridecount from/of a player.
+* `/ig attraction ridecount <category> <name> <add/get/remove/set> [amount]` Add, get, set or remove ridecount from/of a player.
