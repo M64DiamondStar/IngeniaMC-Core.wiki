@@ -30,7 +30,7 @@
 
 ## Attraction
 
-### Management:
+### Management
 * `/ig attraction create <category> <name> <type>` Creates an attraction with a specific type.
 * `/ig attraction delete <category> <name>` Deletes an attraction.
 
@@ -73,3 +73,19 @@ Generates an operating GUI for the given attraction
 Manage the ridecount of the players.
 
 * `/ig attraction ridecount <category> <name> <add/get/remove/set> [amount]` Add, get, set or remove ridecount from/of a player.
+
+
+
+### Visuals
+
+**Gates**
+Manage the gates of a ride.
+
+`/ig attraction gates <category> <name> <add/remove>` Adds or removes gates from the given ride.
+
+
+**Leaderboard**
+Manage the leaderboard of a ride.
+
+`/ig attraction leaderboard <category> <name> setLocation` Sets the location of the leaderboard to the item frame you're looking at. This also means that you must look at an item frame. Else the command will not work.
+`/ig attraction leaderboard <category> <name> reload` Reloads the leaderboard for every player.
