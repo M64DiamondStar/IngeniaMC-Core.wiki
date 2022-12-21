@@ -1,4 +1,4 @@
-## Admin Commands:
+## Admin Commands
 * `/adm back` Teleports you back to the last known location
 * `/adm day` Makes it day
 * `/adm fly` Makes you fly
@@ -14,7 +14,7 @@
 
 
 
-## Ingenia Commands:
+## Ingenia Commands
 
 ### Area
 * `/ig area create <category> <name>`
