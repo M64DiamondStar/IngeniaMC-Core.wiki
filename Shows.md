@@ -8,4 +8,3 @@ _Spawns a redstone torch for the given amount of time on a specific location._
   Location: ThemePark, 0, 0, 0
   Duration: 5
   Delay: 0
-***
