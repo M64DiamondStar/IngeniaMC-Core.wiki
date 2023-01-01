@@ -42,11 +42,15 @@ Basically all the attractions on rails.
 
 * `/ig attraction coaster <category> <name> row <row> <setStation/setSpawn/setDespawn>` Sets the block you're looking at to the block where a redstone torch will be placed for the station/spawn/destroy sign. The block will be removed afterwards.
 
+***
+
 **Freefall**
 This is a free fall tower or some people call it a drop tower attraction.
 
 * `/ig attraction freefall <category> <name> setSpawn` Sets the spawn to the position you're standing at. Keep in mind that this will be the starting point and center of the ride.
 * `/ig attraction freefall <category> <name> <spawn/despawn>` Spawn or despawn the carts of a freefall ride.
+
+***
 
 **Slide**
 This is an attraction that instantly starts when a player enters the cart. When this happens the gravity of the cart will be enabled what was first disabled. An example is the sled ride at the winter event.
@@ -62,12 +66,14 @@ Manages the countdown of the ride.
 * `/ig attraction countdown <category> <name> setTime <amount>` Sets the amount of time the player has to wait when entering a ride before it starts.
 * `/ig attraction countdown <category> <name> setType <type>` Sets the type of the countdown message that will be displayed to the players.
 
+***
 
 **Operate**
 Generates an operating GUI for the given attraction
 
 * `/ig attraction operate <category> <name>`
 
+***
 
 **Ridecount**
 Manage the ridecount of the players.
@@ -83,6 +89,7 @@ Manage the gates of a ride.
 
 * `/ig attraction gates <category> <name> <add/remove>` Adds or removes gates from the given ride.
 
+***
 
 **Leaderboard**
 Manage the leaderboard of a ride.
@@ -90,6 +97,7 @@ Manage the leaderboard of a ride.
 * `/ig attraction leaderboard <category> <name> setLocation` Sets the location of the leaderboard to the item frame you're looking at. This also means that you must look at an item frame. Else the command will not work.
 * `/ig attraction leaderboard <category> <name> reload` Reloads the leaderboard for every player.
 
+***
 
 **Start Show**
 Manage the show that will start with the ride.
