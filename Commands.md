@@ -89,3 +89,10 @@ Manage the leaderboard of a ride.
 
 * `/ig attraction leaderboard <category> <name> setLocation` Sets the location of the leaderboard to the item frame you're looking at. This also means that you must look at an item frame. Else the command will not work.
 * `/ig attraction leaderboard <category> <name> reload` Reloads the leaderboard for every player.
+
+
+**Start Show**
+Manage the show that will start with the ride.
+
+* `/ig attraction show <category> <name> set <show category> <show name>` Sets the show that will start with the ride.
+* `/ig attraction show <category> <name> remove` Removes the show.
