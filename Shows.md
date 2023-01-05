@@ -48,7 +48,7 @@ _Spawns a falling block which you can change the velocity of._
 
 
 ### Fountain
-_Spawns multiple falling blocks which you can change and randomize the velocity of.
+_Spawns multiple falling blocks which you can change and randomize the velocity of._
 
 ```
 '1':
