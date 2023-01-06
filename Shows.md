@@ -125,6 +125,7 @@ _Sets a specific block at a specific location. It changes back to the normal blo
   Block: STONE
   Duration: 100
   Delay: 0
+  # Real: false
 ```
 
 
